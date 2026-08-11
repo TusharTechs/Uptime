@@ -16,8 +16,8 @@ export async function generateMetadata(props: PageProps<"/systems/[slug]">): Pro
   return {
     title: system.name,
     description: system.oneLiner,
-    openGraph: { title: `${system.name} · Tushar Agrawal`, description: system.oneLiner },
-    twitter: { title: `${system.name} · Tushar Agrawal`, description: system.oneLiner },
+    openGraph: { title: `${system.name} · Tushar Agarwal`, description: system.oneLiner },
+    twitter: { title: `${system.name} · Tushar Agarwal`, description: system.oneLiner },
   };
 }
 

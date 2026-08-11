@@ -8,6 +8,12 @@ export interface DirectoryEntry {
   slug: string;
   path: string;
   label: string;
+  /** Plain-language gloss shown alongside `label` everywhere the directory
+   *  renders — the comprehension layer on top of the system name (brief:
+   *  "Self should clearly communicate About Me," etc). Always visible, never
+   *  hover-only — the system name stays the primary identity, this is what
+   *  keeps it from ever being the only explanation. */
+  plainLabel: string;
   description: string;
   status: "ready" | "dormant";
 }
@@ -17,6 +23,7 @@ export const directory: DirectoryEntry[] = [
     slug: "self",
     path: "/self",
     label: "Self",
+    plainLabel: "About",
     description: "Who built this, and why.",
     status: "ready",
   },
@@ -24,6 +31,7 @@ export const directory: DirectoryEntry[] = [
     slug: "capabilities",
     path: "/capabilities",
     label: "Capabilities",
+    plainLabel: "Skills",
     description: "What the system can actually do.",
     status: "ready",
   },
@@ -31,6 +39,7 @@ export const directory: DirectoryEntry[] = [
     slug: "systems",
     path: "/systems",
     label: "Systems",
+    plainLabel: "Work",
     description: "Real things that have shipped.",
     status: "ready",
   },
@@ -38,6 +47,7 @@ export const directory: DirectoryEntry[] = [
     slug: "history",
     path: "/history",
     label: "History",
+    plainLabel: "Experience",
     description: "How this system got here.",
     status: "ready",
   },
@@ -45,6 +55,7 @@ export const directory: DirectoryEntry[] = [
     slug: "engine",
     path: "/engine",
     label: "Engine",
+    plainLabel: "Interactive Demo",
     description: "Give it a problem. Watch it think.",
     status: "ready",
   },
@@ -52,6 +63,7 @@ export const directory: DirectoryEntry[] = [
     slug: "lab",
     path: "/lab",
     label: "Lab",
+    plainLabel: "Experiments",
     description: "What I can make you experience.",
     status: "ready",
   },
@@ -59,6 +71,7 @@ export const directory: DirectoryEntry[] = [
     slug: "channel",
     path: "/channel",
     label: "Channel",
+    plainLabel: "Contact",
     description: "Start a conversation.",
     status: "ready",
   },

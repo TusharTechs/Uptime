@@ -19,7 +19,7 @@ export function TopBar() {
           href="/"
           className="whitespace-nowrap font-mono text-sm font-medium tracking-wide text-ink hover:text-accent transition-colors"
         >
-          TUSHAR AGRAWAL
+          TUSHAR AGARWAL
         </Link>
         <span className="hidden truncate font-mono text-xs text-ink-dim sm:inline">
           {entry ? `~${entry.path}` : "~/"}

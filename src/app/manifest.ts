@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Tushar Agrawal — UPTIME",
+    name: "Tushar Agarwal — UPTIME",
     short_name: "UPTIME",
     description: "Give this site a problem and watch it design a solution.",
     start_url: "/",

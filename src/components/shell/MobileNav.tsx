@@ -78,9 +78,12 @@ export function MobileNav() {
                       className="flex items-center justify-between py-3.5"
                     >
                       <div>
-                        <span className={cn("text-sm", active ? "text-accent" : "text-ink")}>
-                          {entry.label}
-                        </span>
+                        <div className="flex items-baseline gap-1.5">
+                          <span className={cn("text-sm", active ? "text-accent" : "text-ink")}>
+                            {entry.label}
+                          </span>
+                          <span className="text-xs text-ink-dim">· {entry.plainLabel}</span>
+                        </div>
                         <p className="text-xs text-ink-muted">{entry.description}</p>
                       </div>
                       <span className="font-mono text-xs text-ink-dim">{entry.path}</span>

@@ -115,7 +115,10 @@ function PaletteContent({ onClose }: { onClose: () => void }) {
                 i === activeIndex ? "bg-surface-2" : ""
               }`}
             >
-              <span className="text-sm text-ink">{entry.label}</span>
+              <span className="flex items-baseline gap-1.5">
+                <span className="text-sm text-ink">{entry.label}</span>
+                <span className="text-xs text-ink-dim">· {entry.plainLabel}</span>
+              </span>
               <span className="font-mono text-xs text-ink-dim">{entry.path}</span>
             </button>
           </li>

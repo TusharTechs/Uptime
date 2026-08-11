@@ -14,8 +14,8 @@ export async function generateMetadata(props: PageProps<"/lab/[slug]">): Promise
   return {
     title: experiment.name,
     description: experiment.tagline,
-    openGraph: { title: `${experiment.name} · Tushar Agrawal`, description: experiment.tagline },
-    twitter: { title: `${experiment.name} · Tushar Agrawal`, description: experiment.tagline },
+    openGraph: { title: `${experiment.name} · Tushar Agarwal`, description: experiment.tagline },
+    twitter: { title: `${experiment.name} · Tushar Agarwal`, description: experiment.tagline },
   };
 }
 

@@ -96,6 +96,12 @@ body {
   }
 }
 
+/* Used by the Uptime resident's rare speech bubble (SpeechBubble.tsx). */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 /* Reduced motion: strip the three motion tiers down to instant state changes. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

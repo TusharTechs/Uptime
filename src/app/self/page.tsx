@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildLog } from "@/lib/content/buildlog";
+import { UptimeCharacter } from "@/components/character/UptimeCharacter";
+import { selfCharacterZones } from "./characterZones";
 
 export const metadata: Metadata = {
   title: "Self",
@@ -18,11 +20,18 @@ const FIELDS = [
 
 export default function SelfPage() {
   return (
-    <div>
-      <div className="border-b border-border px-6 py-12 lg:px-12 lg:py-16">
+    <div className="relative">
+      <UptimeCharacter zones={selfCharacterZones} />
+
+      <div id="self-identity" className="border-b border-border px-6 py-12 lg:px-12 lg:py-16">
         <p className="mb-3 font-mono text-xs tracking-wide text-accent">/self</p>
-        <h1 className="mb-6 text-2xl font-medium text-ink lg:text-3xl">Self</h1>
-        <dl className="max-w-xl space-y-2">
+        <div className="mb-6 flex flex-wrap items-center gap-3">
+          <h1 className="text-2xl font-medium text-ink lg:text-3xl">Self</h1>
+          <span className="rounded-full border border-border-strong px-2.5 py-0.5 font-mono text-[10px] tracking-wide text-ink-muted">
+            ABOUT
+          </span>
+        </div>
+        <dl id="self-identity-content" className="max-w-xl space-y-2">
           {FIELDS.map((f) => (
             <div key={f.label} className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:gap-3">
               <dt className="shrink-0 font-mono text-xs text-ink-dim sm:w-48">{f.label}</dt>
@@ -32,7 +41,7 @@ export default function SelfPage() {
         </dl>
       </div>
 
-      <div className="max-w-2xl space-y-5 px-6 py-10 leading-relaxed text-ink-muted lg:px-12 lg:py-14">
+      <div id="self-narrative" className="max-w-2xl space-y-5 px-6 py-10 leading-relaxed text-ink-muted lg:px-12 lg:py-14">
         <p>
           Most of what&rsquo;s on this site didn&rsquo;t start as a personal project. It started as a
           production bug at GoKwik, or a manual task at Flash Digital Solutions and Blu Parrot that got
@@ -62,13 +71,13 @@ export default function SelfPage() {
         </p>
       </div>
 
-      <div className="border-t border-border px-6 py-10 lg:px-12 lg:py-14">
+      <div id="self-buildlog" className="border-t border-border px-6 py-10 lg:px-12 lg:py-14">
         <p className="mb-1 font-mono text-xs tracking-wide text-accent">BUILD LOG</p>
         <p className="mb-6 max-w-lg text-sm text-ink-muted">
           A few real fixes made while this project was built — phase-labeled, not dated, because
           inventing calendar dates for them would be its own kind of fabrication.
         </p>
-        <ul className="max-w-2xl space-y-4 border-l border-border pl-5">
+        <ul id="self-buildlog-content" className="max-w-2xl space-y-4 border-l border-border pl-5">
           {buildLog.map((entry, i) => (
             <li key={i}>
               <p className="font-mono text-[11px] tracking-wide text-ink-dim">{entry.phase}</p>

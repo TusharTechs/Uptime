@@ -15,19 +15,19 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Tushar Agrawal",
-    template: "%s · Tushar Agrawal",
+    default: "Tushar Agarwal",
+    template: "%s · Tushar Agarwal",
   },
   description,
   openGraph: {
-    title: "Tushar Agrawal",
+    title: "Tushar Agarwal",
     description,
     type: "website",
     url: siteUrl,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tushar Agrawal",
+    title: "Tushar Agarwal",
     description,
   },
 };
